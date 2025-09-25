@@ -280,8 +280,8 @@ const navigate = useNavigate();
       <h3 className="text-xl font-semibold text-white mb-4">Contact Us</h3>
       <ul className="space-y-2 text-sm">
         <li className="text-gray-400">📍 Bhopal, Madhya Pradesh, India</li>
-        <li className="text-gray-400">✉️ omspatil980@gmail.com</li>
-        <li className="text-gray-400">📞 +91 98*** ***10</li>
+        <li className="text-gray-400">✉️ akshaypatil7611@gmail.com</li>
+        <li className="text-gray-400">📞 +91 76*** ***71</li>
       </ul>
     </div>
 
